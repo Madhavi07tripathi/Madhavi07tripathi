@@ -125,7 +125,7 @@ I'm always open to interesting conversations and collaboration opportunities!
 
 <div align="center">
   
-### ⭐️ From [Madhavi Tripathi](https://github.com/Madhavi07tripathi)
+###  [Madhavi Tripathi](https://github.com/Madhavi07tripathi)
 
 
 </div>
